@@ -1,10 +1,10 @@
 {
-    "name": "lthn/service",
+    "name": "dappcore/service",
     "description": "SaaS service discovery, dependency resolution, and landing pages",
     "license": "EUPL-1.2",
     "require": {
         "php": "^8.2",
-        "lthn/php": "*"
+        "dappcore/php": "*"
     },
     "autoload": {
         "psr-4": {
